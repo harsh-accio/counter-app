@@ -1,0 +1,47 @@
+body {
+  margin: 40px 40px;
+  background-color: black;
+  color: white;
+  font-family: "Roboto", sans-serif;
+}
+p {
+  font-weight: 300;
+  font-size: 18px;
+  color: lightgray;
+}
+h1 {
+  font-weight: 400;
+  font-size: 80px;
+  display: block;
+  margin-bottom: 5px;
+  margin-top: 0;
+}
+.error-message {
+  color: brown;
+  margin: 0px 0px 30px 0px;
+}
+hr {
+  width: 13% ;
+  border: 1px solid rgb(255, 255, 255);
+  margin: 20px 0;
+}
+.btn-section {
+  display: flex;
+  gap: 13px;
+}
+button {
+  border-radius: 0px;
+  border: 1px solid lightgray;
+  width: 140px;
+  height: 40px;
+  cursor: pointer;
+}
+.btn-black {
+  background-color: black;
+  color: white;
+}
+#btn1:disabled {
+  background-color: skyblue;
+  cursor: not-allowed; 
+  opacity: 0.7; 
+}
